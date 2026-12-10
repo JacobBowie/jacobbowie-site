@@ -5,6 +5,13 @@ description: "Case studies. Methodology-forward writeups of public research arti
 listing:
   contents:
     - "*.qmd"
+    - path: ../heat-balance/
+      title: "Heat Balance Explorer"
+      description: "Set air temperature, humidity, work rate and duration, and watch a simulated person's core and skin temperature, sweating and heat budget respond. A Gagge two-node model built for an undergraduate exercise physiology course. Runs in-browser via marimo + Pyodide."
+      image: ../img/heat-balance-tile.png
+      image-alt: "Heat Balance Explorer: sliders for air temperature, humidity, metabolic rate and duration above a chart of simulated core and skin temperature rising over a 90-minute bout at 40 °C and 60 percent humidity."
+      date: "2026-12-09"
+      categories: [thermoregulation, heat stress, teaching, interactive, marimo]
     - path: ../rtsd/
       title: "rtSD Explorer"
       description: "A deterministic forward-simulator for the MEDv4 fitness-fatigue-signal ODE, with a seven-test physiological-plausibility validator that gates the model. Runs in-browser via marimo + Pyodide."

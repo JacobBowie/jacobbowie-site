@@ -60,14 +60,26 @@
     curl -fsSL "https://github.com/JacobBowie/marimo-unlearning/releases/download/${UNLEARNING_TAG}/unlearning-wasm.tar.gz" \
       | tar -xz -C unlearning/notebook
 
+    # Pull the Heat Balance Explorer marimo WASM bundle from the
+    # JacobBowie/heat-balance-explorer release. Self-contained (the Gagge model
+    # is carried inside the notebook, standard library only), ships index.html,
+    # heat_balance.css and assets/ at its root, so /heat-balance/notebook/ serves
+    # the marimo app natively. Built on marimo 0.26.1 (Pyodide 314), unlike the
+    # 0.23.3 embeds above; each bundle is self-contained, so mixed pins are fine.
+    # -f so a missing/renamed release fails the build with a clear curl error.
+    HEAT_TAG="v0.1.1"
+    mkdir -p heat-balance/notebook
+    curl -fsSL "https://github.com/JacobBowie/heat-balance-explorer/releases/download/${HEAT_TAG}/heat-balance-wasm.tar.gz" \
+      | tar -xz -C heat-balance/notebook
+
     # marimo WASM exports can ship marimo's own assistant prompt (CLAUDE.md);
     # it was publicly served at /citation-network/notebook/CLAUDE.md. Strip any
-    # such file from all three notebook bundles before render (2026-10-15).
+    # such file from all four notebook bundles before render (2026-10-15).
     # (Plain rm -f on purpose: this command is a TOML basic string, so a
     # backslash anywhere except at the very end of a line is an invalid
     # escape and breaks config parsing. That includes inside these comments.)
-    rm -f citation-network/notebook/CLAUDE.md rtsd/notebook/CLAUDE.md unlearning/notebook/CLAUDE.md
-    rm -f citation-network/notebook/AGENTS.md rtsd/notebook/AGENTS.md unlearning/notebook/AGENTS.md
+    rm -f citation-network/notebook/CLAUDE.md rtsd/notebook/CLAUDE.md unlearning/notebook/CLAUDE.md heat-balance/notebook/CLAUDE.md
+    rm -f citation-network/notebook/AGENTS.md rtsd/notebook/AGENTS.md unlearning/notebook/AGENTS.md heat-balance/notebook/AGENTS.md
 
     /tmp/quarto/bin/quarto render
   """
@@ -106,6 +118,14 @@
 # embed is silently blank (no console error in some browsers).
 [[headers]]
   for = "/unlearning/notebook/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+
+# /heat-balance hosts the Heat Balance Explorer under /heat-balance/notebook/
+# (the page links to it, rtsd-style). Override the site-wide DENY so the
+# explorer can be embedded same-origin if a page ever iframes it.
+[[headers]]
+  for = "/heat-balance/notebook/*"
   [headers.values]
     X-Frame-Options = "SAMEORIGIN"
 

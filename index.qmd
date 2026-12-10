@@ -132,6 +132,29 @@ preference for reproducible, version-controlled, container-portable analysis.
 </div>
 </div>
 
+<!-- Project: Heat Balance Explorer. Browser-side marimo WASM teaching notebook
+     (Gagge two-node model) hosted at /heat-balance/; pulled at build via HEAT_TAG.
+     Sits after the two papers: heat physiology, and first of the interactives. -->
+
+<div class="project project-thumb-image">
+<div class="project-thumb"><img src="img/heat-balance-tile.png" alt="Heat Balance Explorer: sliders for air temperature, humidity, metabolic rate and duration above a chart of simulated core and skin temperature rising over a 90-minute bout at 40 °C and 60% humidity" /></div>
+<div class="project-body">
+  <h3><a class="stretched-link" href="/heat-balance/">Heat Balance Explorer: an interactive model of the body's heat balance</a></h3>
+  <div class="project-meta">Teaching tool &middot; browser-side marimo + Pyodide</div>
+  <p>
+  Set the air temperature, humidity, work rate and duration, and watch a simulated
+  person's core and skin temperature, sweating and heat budget respond, with a
+  verdict on whether the heat load can be sustained. A Gagge two-node model built
+  for an undergraduate exercise physiology course; it runs entirely in your
+  browser via marimo + Pyodide, so students install nothing.
+  </p>
+<div class="project-links">
+<a href="/heat-balance/notebook/">Live demo</a>
+<a href="https://github.com/JacobBowie/heat-balance-explorer">Repository</a>
+</div>
+</div>
+</div>
+
 <!-- Project 3: rtSD Explorer (formerly synthesim). Browser-side marimo WASM
      explorer hosted natively at /rtsd/; R Shiny + Docker in the repo. -->
 
