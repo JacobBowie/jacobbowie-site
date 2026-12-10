@@ -3,7 +3,7 @@ title: "Heat Balance Explorer"
 subtitle: "An interactive teaching notebook for the body's heat balance in the heat"
 pagetitle: "Heat Balance Explorer | Jacob Bowie, PhD"
 image: ../img/heat-balance-card.png
-image-alt: "Heat Balance Explorer: sliders for air temperature, humidity, metabolic rate and duration above a chart of simulated core and skin temperature rising over a 90-minute bout at 40 °C and 60% humidity"
+image-alt: "Heat Balance Explorer: simulated core and skin temperature over a 90-minute bout at 40 °C and 60% humidity; core temperature climbs from 36.8 to 39.6 °C and is still rising at the end"
 description: >
   Move the air temperature, humidity, work rate and duration, and watch a
   simulated person's core and skin temperature, sweating and heat budget
@@ -17,23 +17,23 @@ categories:
   - teaching
 format:
   html:
-    # Light island: the hero is a full-bleed light screenshot of the notebook,
-    # and the notebook it links to is light-themed, so a dark page would put a
-    # white slab on dark and flip theme on click. Same choice as /rtsd/.
+    # Light island: the hero is a full-width white-background chart, and the
+    # notebook it links to is light-themed, so a dark page would put a white
+    # slab on dark and flip theme on click. Same choice as /rtsd/.
     respect-user-color-scheme: false
     page-layout: full
 ---
 
-<figure class="figure">
-<img src="../img/heat-balance-hero.png" class="img-fluid figure-img" style="width:100%" alt="The Heat Balance Explorer at 40 °C air temperature, 60% humidity and a brisk-walking work rate for 90 minutes: core temperature climbs from about 36.8 to 39.6 °C and skin temperature from about 33.7 to 38.2 °C.">
-<figcaption>The default scenario: 90 minutes of brisk walking at 40 °C and 60% humidity. Core temperature is still climbing when the bout ends.</figcaption>
-</figure>
-
-## Try it
-
 Heat Balance Explorer is an interactive model of how the body gains and loses heat during exercise in the heat. Set the air temperature, humidity, work rate and duration, then watch a simulated person's core and skin temperature, sweating and heat budget respond, with a verdict on whether the heat load can be sustained.
 
 [**Open the interactive explorer &rarr;**](/heat-balance/notebook/){.btn .btn-primary role="button"}
+
+<figure class="figure">
+<a href="/heat-balance/notebook/"><img src="../img/heat-balance-hero.png" class="img-fluid figure-img" style="width:100%" alt="Simulated core and skin temperature for 90 minutes of brisk walking at 40 °C air temperature and 60% humidity: core temperature climbs from 36.8 to 39.6 °C and skin temperature from 33.7 to 38.2 °C. Opens the interactive explorer."></a>
+<figcaption>90 minutes of brisk walking at 40 °C and 60% humidity. Core temperature is still climbing when the bout ends. The explorer opens at 40% humidity, where core temperature levels off near 37.7 °C: try raising the humidity.</figcaption>
+</figure>
+
+## Try it
 
 ::: {.callout-note}
 Runs entirely in your browser via [marimo](https://marimo.io) + Pyodide, so there is nothing to install. Built for an undergraduate exercise physiology course.

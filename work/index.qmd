@@ -9,7 +9,7 @@ listing:
       title: "Heat Balance Explorer"
       description: "Set air temperature, humidity, work rate and duration, and watch a simulated person's core and skin temperature, sweating and heat budget respond. A Gagge two-node model built for an undergraduate exercise physiology course. Runs in-browser via marimo + Pyodide."
       image: ../img/heat-balance-tile.png
-      image-alt: "Heat Balance Explorer: sliders for air temperature, humidity, metabolic rate and duration above a chart of simulated core and skin temperature rising over a 90-minute bout at 40 °C and 60 percent humidity."
+      image-alt: "Heat Balance Explorer: simulated core and skin temperature over a 90-minute bout at 40 °C and 60 percent humidity; core temperature climbs from 36.8 to 39.6 °C and is still rising at the end."
       date: "2026-12-09"
       categories: [thermoregulation, heat stress, teaching, interactive, marimo]
     - path: ../rtsd/

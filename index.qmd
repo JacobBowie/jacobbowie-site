@@ -137,7 +137,7 @@ preference for reproducible, version-controlled, container-portable analysis.
      Sits after the two papers: heat physiology, and first of the interactives. -->
 
 <div class="project project-thumb-image">
-<div class="project-thumb"><img src="img/heat-balance-tile.png" alt="Heat Balance Explorer: sliders for air temperature, humidity, metabolic rate and duration above a chart of simulated core and skin temperature rising over a 90-minute bout at 40 °C and 60% humidity" /></div>
+<div class="project-thumb"><img src="img/heat-balance-tile.png" alt="Heat Balance Explorer: simulated core and skin temperature over a 90-minute bout at 40 °C and 60% humidity; core temperature climbs from 36.8 to 39.6 °C and is still rising at the end" /></div>
 <div class="project-body">
   <h3><a class="stretched-link" href="/heat-balance/">Heat Balance Explorer: an interactive model of the body's heat balance</a></h3>
   <div class="project-meta">Teaching tool &middot; browser-side marimo + Pyodide</div>
