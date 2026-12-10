@@ -48,3 +48,10 @@ rtsd/notebook/
 # marimo-unlearning WASM bundle pulled at build time from
 # JacobBowie/marimo-unlearning releases, not committed.
 unlearning/notebook/
+
+# Heat Balance Explorer marimo WASM bundle pulled at build time from
+# JacobBowie/heat-balance-explorer releases, not committed.
+heat-balance/notebook/
+
+# Local Netlify folder
+.netlify
